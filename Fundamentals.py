@@ -335,3 +335,183 @@
 # else:
 #     print("Role is not Available")
 
+### LOOPS
+
+# A for loop is mainly used when you want to iterate through a sequence such as a list, tuple, string, set, or dictionary.
+
+# for i in range(1,11):
+#     print(i)
+# n = 20
+# for i in range(1, n+1):
+#     if i % 2 == 0:
+#         print(i)
+
+# for i in range(1,11):
+#     print(5*i)
+
+# total = 0
+# for i in range(11):
+#     total += i
+# print(total)
+
+# numbers = [25, 10, 75, 42, 90, 33]
+# largest = numbers[0]
+# for i in range(1,len(numbers)):
+#     if numbers[i] > largest:
+#         largest = numbers[i]
+# print(largest)
+
+# numbers = [12, 7, 25, 40, 18, 33, 50, 9]
+# e_c = 0
+# o_c = 0
+# for i in numbers:
+#     if i % 2 == 0:
+#         e_c += 1
+#     else:
+#         o_c += 1
+# print("even nums: ",e_c)
+# print("Odd nums: ",o_c)
+
+# text = "Python Programming"
+# vow = 0
+# conso = 0
+# for i in text:
+#     if i.lower() in "aeiou":
+#         vow += 1
+#     else:
+#         conso += 1
+# print(vow)
+# print(conso)
+
+### WHILE --> A while loop repeats code as long as a condition is True
+
+# i = 1
+# while i <= 10:
+#     print(i)
+#     i += 1
+
+# i = 10
+# while i >= 1:
+#     print(i)
+#     i-=1
+
+# i = 1 
+# sum = 0
+# while  i <= 10:
+#     sum = sum + i
+#     i += 1
+# print(sum)
+
+### break,continue,pass
+
+# for i in range(1,10):
+#     if i == 7:
+#         break
+#     print(i)
+
+# for i in range(1,11):
+#     if i == 5:
+#         continue
+#     print(i)
+
+### FUNCTIONS--->A function is a reusable block of code.
+
+# def greet():
+#     print("Hello welcome to python learning")
+# greet()
+
+# def sq(num):
+#     return num**2
+# print(sq(10))
+
+### return vs print()
+
+# print()
+
+# Displays something:
+
+# def sq(num):
+#     print(num ** 2)
+
+# result = sq(5)
+# print(result)
+
+# Output:
+
+# 25
+# None
+# return
+
+# Sends a value back to the caller:
+
+# def sq(num):
+#     return num ** 2
+
+# result = sq(5)
+# print(result)
+
+# Output:
+# 25
+
+# def addd(a,b):
+#     return a+b 
+# print(addd(2,4))
+
+# def newf(name, course="python"):
+#     return f"{name} is learning {course}"
+# print(newf(2))
+# print("lokey","AIML")
+
+# def emp(name, age, sal):
+#     print(f"name is: {name}")
+#     print(f"age is: {age}")
+#     print(f"sal is: {sal}")
+# emp(sal=10093,name="lokey",age=34)
+
+# def func(*args):
+#     total = 1
+#     for i in args:
+#         total *= i
+#     print(total)
+# func(2,3)
+# func(2,3,4,5,6)
+
+# def employee(**kwargs):
+#     for key, val in kwargs.items():
+#         print(key, ":", val)
+# employee(name="lokey", age=23, course = "AIML", gender = "Male")
+
+# def emplo(name, *skills, **info):
+#     print(name)
+#     print(skills)
+#     print(info)
+# emplo("lokey","python","java","C","c++","Ruby",nam="lokey",age=23,college="MITS")
+
+### SCope--->Scope means where a variable can be accessed.
+
+# x = 100
+# def tezt():
+#     y = 50
+#     print(x)
+#     print(y)
+# tezt()
+
+# x =  100 
+# def test():
+#     y = 50
+# print(x)
+# print(y)
+# test()
+
+### COMPREHENSIONS
+
+# powers = [i*i for i in range(1,11)]
+# print(powers)
+
+
+# nums = [1, 2, 2, 3, 4, 4, 5, 5, 6]
+# nums = {n*n for n in nums}
+# print(nums)
+
+# squarees = {n : n*n for n in range(1,11)}
+# print(squarees)
